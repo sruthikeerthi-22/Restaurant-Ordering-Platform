@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF3E0"/>
+      <stop offset="100%" stop-color="#FFE0B2"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#bg)"/>
+  <circle cx="320" cy="245" r="165" fill="#F7EFE5" stroke="#D9C5B2" stroke-width="6"/>
+  <circle cx="320" cy="245" r="140" fill="#FFFDF9"/>
+  <!-- Taco 1 -->
+  <path d="M190 265 C190 185, 310 185, 310 265 Z" fill="#F4B942" stroke="#D48C1C" stroke-width="4"/>
+  <circle cx="230" cy="245" r="14" fill="#C94A29"/>
+  <circle cx="265" cy="238" r="14" fill="#C94A29"/>
+  <path d="M205 245 Q235 225 260 245 T295 245" fill="none" stroke="#4D9A43" stroke-width="10" stroke-linecap="round"/>
+  <!-- Taco 2 -->
+  <path d="M295 280 C295 200, 425 200, 425 280 Z" fill="#F7C75B" stroke="#D48C1C" stroke-width="4"/>
+  <circle cx="335" cy="260" r="14" fill="#B83B1D"/>
+  <circle cx="375" cy="255" r="14" fill="#B83B1D"/>
+  <path d="M310 260 Q345 240 370 260 T410 260" fill="none" stroke="#4D9A43" stroke-width="10" stroke-linecap="round"/>
+  <!-- Lime wedge & guacamole bowl -->
+  <circle cx="425" cy="180" r="36" fill="#2F3E46"/>
+  <circle cx="425" cy="180" r="28" fill="#7FB069"/>
+  <circle cx="418" cy="174" r="5" fill="#E63946"/>
+  <circle cx="432" cy="185" r="5" fill="#E63946"/>
+  <path d="M185 180 A30 30 0 0 1 235 205 L205 205 Z" fill="#8AC926" stroke="#52791D" stroke-width="3"/>
+</svg>

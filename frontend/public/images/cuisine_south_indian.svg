@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+  <defs>
+    <linearGradient id="sbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F4E8"/>
+      <stop offset="100%" stop-color="#E7E2C9"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#sbg)"/>
+  <!-- Banana leaf plate -->
+  <path d="M90 260 Q320 120 550 230 Q490 380 140 350 Z" fill="#4F8A4B" stroke="#3B6D37" stroke-width="5"/>
+  <!-- Golden Masala Dosa cone/roll -->
+  <path d="M160 285 L430 190 L470 285 Z" fill="#E39D3B" stroke="#BA751E" stroke-width="4"/>
+  <path d="M160 285 L470 285 L445 312 L180 312 Z" fill="#CE8326"/>
+  <!-- Chutneys & Sambar bowls -->
+  <circle cx="240" cy="210" r="32" fill="#E6E1D6" stroke="#B8B0A0" stroke-width="4"/>
+  <circle cx="240" cy="210" r="24" fill="#FAF8F5"/>
+  <circle cx="320" cy="188" r="32" fill="#E6E1D6" stroke="#B8B0A0" stroke-width="4"/>
+  <circle cx="320" cy="188" r="24" fill="#D9532F"/>
+  <circle cx="405" cy="175" r="34" fill="#E6E1D6" stroke="#B8B0A0" stroke-width="4"/>
+  <circle cx="405" cy="175" r="26" fill="#C97A16"/>
+</svg>

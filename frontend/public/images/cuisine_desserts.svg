@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480">
+  <defs>
+    <linearGradient id="dbg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FDF2EE"/>
+      <stop offset="100%" stop-color="#F6DFD6"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="480" fill="url(#dbg)"/>
+  <ellipse cx="320" cy="315" rx="190" ry="65" fill="#FFFFFF" stroke="#E5D4CC" stroke-width="5"/>
+  <!-- Chocolate Lava Cake -->
+  <path d="M200 295 L220 205 C220 190, 310 190, 310 205 L330 295 Z" fill="#4A2C2A"/>
+  <ellipse cx="265" cy="205" rx="45" ry="14" fill="#6D433E"/>
+  <path d="M240 206 C245 245, 255 270, 265 295 C275 270, 285 245, 290 206 Z" fill="#8C4A32"/>
+  <!-- Vanilla Gelato Scoop -->
+  <circle cx="385" cy="272" r="46" fill="#FFF8E7" stroke="#EADBC0" stroke-width="3"/>
+  <circle cx="372" cy="255" r="4" fill="#D4A373"/>
+  <circle cx="395" cy="275" r="3" fill="#D4A373"/>
+  <!-- Berry Garnish -->
+  <circle cx="332" cy="298" r="14" fill="#D62828"/>
+  <circle cx="352" cy="306" r="11" fill="#B51745"/>
+  <path d="M265 186 Q275 168 292 174 Q282 192 265 186 Z" fill="#52B788"/>
+</svg>
